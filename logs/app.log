@@ -1,0 +1,90 @@
+2026-05-06T09:02:33.816Z [INFO] Server running on port 3000
+2026-05-06T09:02:34.104Z [INFO] Server running on port 3000
+2026-05-06T09:04:12.077Z [INFO] Server running on port 3000
+2026-05-06T09:04:58.490Z [INFO] Server running on port 3000
+2026-05-06T09:08:17.564Z [ERROR] MONGODB_URI is not set
+2026-05-06T09:08:17.564Z [ERROR] MONGODB_URI is not set
+2026-05-06T09:08:33.788Z [ERROR] MONGODB_URI is not set
+2026-05-06T09:08:33.791Z [ERROR] MONGODB_URI is not set
+2026-05-06T09:08:39.685Z [ERROR] MONGODB_URI is not set
+2026-05-06T09:08:39.687Z [ERROR] MONGODB_URI is not set
+2026-05-06T09:13:02.570Z [ERROR] MONGODB_URI is not set
+2026-05-06T09:13:02.649Z [ERROR] MONGODB_URI is not set
+2026-05-06T09:15:40.734Z [ERROR] MONGODB_URI is not set
+2026-05-06T09:15:40.734Z [ERROR] MONGODB_URI is not set
+2026-05-06T09:15:44.374Z [ERROR] MONGODB_URI is not set
+2026-05-06T09:15:44.374Z [ERROR] MONGODB_URI is not set
+2026-05-06T09:15:54.188Z [ERROR] MONGODB_URI is not set
+2026-05-06T09:15:54.190Z [ERROR] MONGODB_URI is not set
+2026-05-06T09:16:06.264Z [ERROR] MONGODB_URI is not set
+2026-05-06T09:16:06.265Z [ERROR] MONGODB_URI is not set
+2026-05-06T09:16:07.857Z [ERROR] MONGODB_URI is not set
+2026-05-06T09:16:07.857Z [ERROR] MONGODB_URI is not set
+2026-05-06T09:16:08.436Z [ERROR] MONGODB_URI is not set
+2026-05-06T09:16:08.438Z [ERROR] MONGODB_URI is not set
+2026-05-06T09:17:59.287Z [ERROR] MONGODB_URI is not set
+2026-05-06T09:20:24.329Z [ERROR] MONGODB_URI is not set
+2026-05-06T09:20:24.330Z [ERROR] MONGODB_URI is not set
+2026-05-06T09:21:57.358Z [ERROR] MONGODB_URI is not set
+2026-05-06T09:21:57.359Z [ERROR] MONGODB_URI is not set
+2026-05-06T09:22:04.361Z [ERROR] MONGODB_URI is not set
+2026-05-06T09:22:04.361Z [ERROR] MONGODB_URI is not set
+2026-05-06T09:24:15.738Z [ERROR] MONGODB_URI is not set
+2026-05-06T09:24:15.740Z [ERROR] MONGODB_URI is not set
+2026-05-06T09:31:28.079Z [INFO] MongoDB connected successfully
+2026-05-06T09:31:28.082Z [INFO] Server running on port 3000
+2026-05-06T09:31:36.973Z [INFO] MongoDB connected successfully
+2026-05-06T09:39:28.480Z [INFO] MongoDB connected successfully
+2026-05-06T09:42:45.068Z [INFO] MongoDB connected successfully
+2026-05-06T09:47:20.581Z [INFO] MongoDB connected successfully
+2026-05-06T09:47:20.585Z [INFO] Server running on port 3000
+2026-05-06T09:47:44.613Z [INFO] MongoDB connected successfully
+2026-05-06T09:47:44.616Z [INFO] Server running on port 3000
+2026-05-06T09:48:14.329Z [INFO] MongoDB connected successfully
+2026-05-06T09:48:14.332Z [INFO] Server running on port 3000
+2026-05-06T09:51:20.278Z [INFO] MongoDB connected successfully
+2026-05-06T09:51:20.281Z [INFO] Server running on port 3000
+2026-05-06T09:51:36.083Z [INFO] MongoDB connected successfully
+2026-05-06T09:51:36.086Z [INFO] Server running on port 3000
+2026-05-06T09:53:59.475Z [INFO] GET / 404 16ms
+2026-05-06T09:54:37.161Z [INFO] MongoDB connected successfully
+2026-05-06T09:54:37.162Z [ERROR] port is not defined
+2026-05-06T09:55:00.057Z [INFO] MongoDB connected successfully
+2026-05-06T09:55:00.062Z [INFO] Server running on port 3000
+2026-05-06T09:55:00.196Z [INFO] GET / 404 8ms
+2026-05-06T10:01:08.912Z [INFO] MongoDB disconnected
+2026-05-06T10:01:08.914Z [ERROR] Invalid scheme, expected connection string to start with "mongodb://" or "mongodb+srv://"
+2026-05-06T10:04:10.717Z [INFO] MongoDB disconnected
+2026-05-06T10:04:10.719Z [ERROR] Invalid scheme, expected connection string to start with "mongodb://" or "mongodb+srv://"
+2026-05-06T10:04:14.728Z [INFO] MongoDB disconnected
+2026-05-06T10:04:14.730Z [ERROR] Invalid scheme, expected connection string to start with "mongodb://" or "mongodb+srv://"
+2026-05-06T10:04:19.157Z [INFO] MongoDB disconnected
+2026-05-06T10:04:19.158Z [ERROR] Invalid scheme, expected connection string to start with "mongodb://" or "mongodb+srv://"
+2026-05-06T10:04:29.633Z [INFO] MongoDB disconnected
+2026-05-06T10:04:29.634Z [ERROR] Invalid scheme, expected connection string to start with "mongodb://" or "mongodb+srv://"
+2026-05-06T10:04:34.405Z [INFO] MongoDB disconnected
+2026-05-06T10:04:34.406Z [ERROR] Invalid scheme, expected connection string to start with "mongodb://" or "mongodb+srv://"
+2026-05-06T10:07:09.165Z [INFO] MongoDB disconnected
+2026-05-06T10:07:09.574Z [INFO] MongoDB disconnected
+2026-05-06T10:07:09.576Z [ERROR] Invalid scheme, expected connection string to start with "mongodb://" or "mongodb+srv://"
+2026-05-06T10:18:37.658Z [INFO] MongoDB connected successfully
+2026-05-06T10:18:37.675Z [INFO] Server running on port 3000
+2026-05-06T10:20:03.925Z [INFO] MongoDB connected successfully
+2026-05-06T10:20:03.932Z [INFO] Server running on port 3000
+2026-05-06T10:20:09.654Z [INFO] MongoDB connected successfully
+2026-05-06T10:21:16.656Z [INFO] MongoDB connected successfully
+2026-05-06T10:21:16.662Z [INFO] Server running on port 3000
+2026-05-06T10:21:33.083Z [INFO] GET / 404 15ms
+2026-05-06T10:21:33.639Z [INFO] GET / 404 2ms
+2026-05-06T10:21:33.850Z [INFO] GET / 404 2ms
+2026-05-06T10:21:34.007Z [INFO] GET / 404 2ms
+2026-05-06T10:21:34.145Z [INFO] GET / 404 2ms
+2026-05-06T10:21:34.306Z [INFO] GET / 404 2ms
+2026-05-06T10:21:34.439Z [INFO] GET / 404 2ms
+2026-05-06T10:21:41.009Z [INFO] MongoDB connected successfully
+2026-05-06T10:21:41.015Z [INFO] Server running on port 3000
+2026-05-06T10:35:25.773Z [INFO] MongoDB connected successfully
+2026-05-06T10:36:01.482Z [INFO] MongoDB connected successfully
+2026-05-06T10:36:01.487Z [INFO] Server running on port 3001
+2026-05-06T10:45:59.934Z [INFO] MongoDB connected successfully
+2026-05-06T10:45:59.940Z [INFO] Server running on port 3001
